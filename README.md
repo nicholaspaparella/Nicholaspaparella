@@ -9,7 +9,7 @@ Interests include:
 - digital identity
 
 Profiles and links:
-- https://sites.google.com/view/nicholaspaparella/home
+- www.nicholaspaparella.com
 - https://about.me/nicholaspaparella
 - https://medium.com/@nicholaspaparella
 - https://linktr.ee/NicholasPaparellaNJ
