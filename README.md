@@ -1,19 +1,16 @@
-# Nicholas Paparella
+# Nicholas ("Nick") Paparella
 
-Based in New Jersey.
+From Hamburg, New Jersey.
 
-Interests include:
-- business
-- technology
-- long-term growth
-- digital identity
+Occasional notes on the seasons in Sussex County, books, and long-term ideas in technology.
 
 Profiles and links:
-- www.nicholaspaparella.com
-- https://about.me/nicholaspaparella
-- https://medium.com/@nicholaspaparella
-- https://linktr.ee/NicholasPaparellaNJ
-- https://x.com/Paparellanj
-- https://www.linkedin.com/in/nicholaspaparella
 
-This profile serves as a central reference point for publicly available profiles and platforms associated with Nicholas Paparella.
+- [nicholaspaparella.com](https://www.nicholaspaparella.com)
+- [About](https://www.nicholaspaparella.com/about)
+- [Medium](https://medium.com/@nicholaspaparella)
+- [Substack](https://nicholaspaparella.substack.com)
+- [LinkedIn](https://www.linkedin.com/in/nicholaspaparella)
+- [X](https://x.com/Paparellanj)
+- [about.me](https://about.me/nicholaspaparella)
+- [Linktree](https://linktr.ee/NicholasPaparellaNJ)
